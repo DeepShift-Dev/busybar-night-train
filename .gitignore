@@ -1,0 +1,40 @@
+node_modules
+dist
+*.log
+
+# Yarn 2+ install state, rebuilt on every install
+.yarn/install-state.gz
+
+# Vite reads these, and they tend to hold secrets
+.env
+.env.*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
+
+# Python caches from the art tools
+__pycache__/
+
+# Working notes: not for the public repository
+SPEC.md
+NOTES.md
+
+# Working pictures (Setup screen captures): not for the public repository
+notes/
+
+# Sound trials that were not chosen: not packed, not published
+sound-candidates/
+
+# The catalog texts as drafted; catalog.json holds them for publishing
+CATALOG.md
+
+# Kept out of the public repository by BUSY Bar Emulator
+.busy/
+submission/
+._*
+Thumbs.db
+desktop.ini

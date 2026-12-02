@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.train",
+  "name": "Night Train",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "A window seat on a night train: six pixel-art lands roll past in layers, reshuffled as you ride so they never loop.",
+  "author": "DeepShift-Dev"
+}

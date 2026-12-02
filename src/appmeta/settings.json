@@ -1,0 +1,73 @@
+{
+  "format_version": 1,
+  "version": 3,
+  "fields": {
+    "brightness": {
+      "type": "enum",
+      "label": "Brightness",
+      "description": "Night is for a dark room.",
+      "options": [
+        { "value": "bright", "label": "Bright" },
+        { "value": "dim", "label": "Dim" },
+        { "value": "night", "label": "Night" }
+      ],
+      "default": "bright"
+    },
+    "journey": {
+      "type": "enum",
+      "label": "New land every",
+      "description": "How long the train stays in a land before a tunnel takes it to the next.",
+      "options": [
+        { "value": "2", "label": "2 min" },
+        { "value": "5", "label": "5 min" },
+        { "value": "10", "label": "10 min" },
+        { "value": "30", "label": "30 min" },
+        { "value": "0", "label": "Never" }
+      ],
+      "default": "5"
+    },
+    "weather": {
+      "type": "enum",
+      "label": "Rain and snow",
+      "options": [
+        { "value": "sometimes", "label": "At times" },
+        { "value": "never", "label": "Never" },
+        { "value": "always", "label": "Always" }
+      ],
+      "default": "sometimes"
+    },
+    "clock": {
+      "type": "boolean",
+      "label": "Show the time",
+      "description": "A small clock on the sky, on the side away from the moon.",
+      "default": false
+    },
+    "hour24": {
+      "type": "boolean",
+      "label": "24-hour clock",
+      "description": "On: 21:40. Off: 9:40p, with a p after noon.",
+      "default": false
+    },
+    "whistle": {
+      "type": "boolean",
+      "label": "Whistle sound",
+      "description": "On: Start/Pause blows the whistle with its sound. Off: the steam without the sound.",
+      "default": true
+    },
+    "rails": {
+      "type": "boolean",
+      "label": "Rail sounds",
+      "default": false
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        { "value": "once", "label": "Once" },
+        { "value": "always", "label": "Always" }
+      ],
+      "default": "once"
+    }
+  }
+}
